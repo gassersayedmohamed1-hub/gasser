@@ -29,7 +29,7 @@ export function describeValue(value) {
  * @returns {string}
  */
 export function priceLabel(product, amount) {
-    return `${product} costs ${...} EGP`;
+    return `${product} costs ${amount} EGP`;
 }
 
 /**
@@ -42,7 +42,7 @@ export function priceLabel(product, amount) {
  * @returns {boolean}
  */
 export function isExpensive(amount) {
-  return amount > ...;
+  return amount > 100;
 }
 
 /**
@@ -56,11 +56,11 @@ export function isExpensive(amount) {
  */
 export function shippingCost(orderTotal) {
 
-}  if (orderTotal > ...) {
+  if (orderTotal > 500) {
     return 0;
   }
-  return ...;
-
+  return 50;
+}
 /**
  * Describes how much of something is left.
  *   0          -> "Out of stock"
@@ -74,8 +74,8 @@ export function stockLabel(count) {
     if (count === 0) {
     return "Out of stock";
   } else if (count < 10) {
-    return "...";
+    return "low stock";
   } else {
-    return "...";
+    return "in stock";
   }
 }
