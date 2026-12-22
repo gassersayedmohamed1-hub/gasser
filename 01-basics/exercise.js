@@ -1,4 +1,4 @@
-// 01-basics — your work goes in this file.
+﻿// 01-basics — your work goes in this file.
 //
 // The lesson is in example.js:  node 01-basics/example.js
 // Check your work with:         npm test 01
@@ -74,8 +74,8 @@ export function stockLabel(count) {
     if (count === 0) {
     return "Out of stock";
   } else if (count < 10) {
-    return "low stock";
+    return "Low stock";
   } else {
-    return "in stock";
+    return "In stock";
   }
 }
